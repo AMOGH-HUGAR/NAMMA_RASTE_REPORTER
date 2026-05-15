@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#1565C0</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="secondary">#F59E0B</color>
+    <string name="app_name">Namma-Raste Reporter</string>
+    <string name="google_maps_key">AIzaSyAYFknEzPDrqMCgcUJgxU6vqbGmeHI2OME</string>
+    <style name="Theme.NammaRaste" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:colorAccent">@color/secondary</item>
+    </style>
+</resources>
